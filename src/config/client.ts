@@ -30,8 +30,8 @@ export const client = {
   twitter: "",
 
   // Reviews
-  googleRating: "5.0",
-  reviewCount: "0",
+  googleRating: "5",
+  reviewCount: "7",
 
   // Services
   services: [
@@ -79,9 +79,13 @@ export const client = {
 
   // Reviews — placeholder
   reviews: [
-    { name: "Happy Customer", rating: 5, text: "Excellent work, very professional team. Would highly recommend to anyone looking for quality landscaping.", date: "2025" },
-    { name: "Satisfied Client", rating: 5, text: "Transformed our garden completely. Great communication throughout the project.", date: "2025" },
-    { name: "Local Resident", rating: 5, text: "Reliable, punctual and the finished result exceeded our expectations.", date: "2025" },
+    { name: "Frederique Lambrakis-Haddad", rating: 5, text: "Claire did a large and complicated project for us and we were really, really happy with her artistic eye and the quality of plants and products she provided.  She project managed--and her gardening team were also brilliant.  We are now a …  ", date: "4 months ago" },
+    { name: "Helen Schamroth", rating: 5, text: "Claire designed and managed the transformation of our roof terrace. From the moment we met her we felt confident that she could help us realise our dreams in creating a wonderful outdoor space. We found her to be attentive and diligent and very easy", date: "3 years ago" },
+    { name: "Pearly Grey", rating: 5, text: "It was a pleasure working with Claire. We had to communicate remotely until she came on site to oversee the project. Her responses and plan came together perfectly. …  ", date: "5 years ago" },
+    { name: "Lynn Baxter", rating: 5, text: "Words cannot describe how pleased we are that we came across Claire.  We had no idea about what to do with our garden. We had just got an adorable …  ", date: "4 years ago" },
+    { name: "John Howard", rating: 5, text: "Claire is an excellent garden designer. She really listened to what we wanted, took account of our lifestyle, the surrounding area, the location of the sun and the style of our house. I’d highly recommend to anyone. We can’t wait to start turning the", date: "5 years ago" },
+    { name: "andrew rance", rating: 5, text: "Had an amazing experience with Claire. Great designs for the backgarden, took onboard what we wanted and made great suggestions for the space. …  ", date: "4 years ago" },
+    { name: "Garth", rating: 5, text: "We thoroughly recommend Claire Winchester Landscape & Garden Design.  From the onset of our foray into garden design, Claire has been an incredible …  ", date: "4 years ago" },
   ] as { name: string; rating: number; text: string; date: string; badge?: string }[],
 
   // SEO
